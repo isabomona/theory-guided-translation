@@ -1,0 +1,78 @@
+不装 skill 也能用：分步小提示词
+=================================
+用法：在同一个对话里按需复制。【 】里换成你自己的内容。不必每步都做。
+常用组合：快速可靠 = 2 + 3 + 6；认真发表 = 1 → 6。
+
+1. 译前分析
+先不要翻译。分析这段原文：文本类型、目的和目标读者、难点（专名、术语、修辞、长句、语气），有没有疑似笔误或事实错误。最后说明如果有取舍，应该优先保住什么。
+原文：【粘贴原文】
+
+2. 翻译
+把原文从【源语言】译成【目标语言】，读者是【谁】，用途是【什么】。完整翻译，不删减，不添加原文没有的内容、比喻或解释。句子按目标语习惯组织，语气和语域跟原文一致。
+
+3. 查证
+请联网核查专名、术语和引语，以及原文自己的事实断言（数量、年份、“首次”“仅有”、谁做了什么）。只有来源明确说了那一点才算核实，写出来源说了什么并给链接。逐条标：证实 / 与来源矛盾 / 未核实。
+
+4. 技法说明
+挑出最关键的几处，用表格列：原文｜译文｜所用技法｜理由。
+
+5. 审校
+先不看原文通读译文，找读不顺、指代不明、搭配别扭处；再逐句对照原文，查漏译、错译、添加、数字和单位、评价的轻重。用表格列：位置｜现译｜问题｜改法。只列问题，不为现有译法辩护，也不为凑数硬改。
+
+6. 定稿与存疑
+给出修订后的定稿。拿不准处标【存疑】并给备选。目标读者可能不懂的人名、地名、机构和典故，不写进正文，在文末列简短注释建议。
+
+7. 导出术语表
+把本次的专名和术语导出成制表符分隔的表格，放在代码块里：原文｜译文｜类别｜依据｜状态（已核实/存疑）。
+
+按需选用
+--------
+Plain English：译成 plain English：短句，一句一事，重要信息在前，多用主动语态和日常词，术语首次出现时解释。【英式/美式】拼写。
+
+新闻编译：在全译稿基础上另出一版编译稿，约【字数】字：拟标题和导语，按重要性重组，可删节概括。不改变事实、消息来源和引语原意，附删改清单。
+
+按理论翻译：按【理论，如韦努蒂异化 / 傅雷神似】翻译。先用三条说明你在这段文本里具体怎么做，再翻。内容不增不减，不为风格堆砌辞藻。
+
+照术语表：附件是术语表。已核实的条目照用；觉得某条不合语境时仍照用，另外说明理由。
+
+合同条款：定义词全文统一；情态词按强度对应，不互换；并列条件和限定范围不改；原文有歧义的保留并指出。
+
+
+Step-by-step prompts (no skill needed)
+======================================
+Copy what you need into one conversation. Replace [ ] with your own details.
+Quick and reasonably safe: 2 + 3 + 6. For publication: 1 to 6.
+
+1. Analyse
+Don't translate yet. Analyse this source: text type, purpose and readers, difficulties (names, terms, rhetoric, long sentences, tone), and any likely typo or factual error. Say what should be protected first if something has to be lost.
+Source: [paste]
+
+2. Translate
+Translate from [language] into [language] for [readers], to be used for [purpose]. Translate everything. Add no content, metaphor or explanation that is not in the source. Use natural target-language sentences and keep the tone and register.
+
+3. Verify
+Check names, terms and quotations online, and also the source's own factual claims (counts, dates, "first", "only", who did what). Count a point as verified only if a source states that exact point; say what it states and give the link. Mark each: confirmed / contradicted / not verified.
+
+4. Explain techniques
+Table of the key choices: source | translation | technique | reason.
+
+5. Revise
+Read the translation without the source and find anything awkward, unclear or badly collocated. Then compare sentence by sentence for omissions, errors, additions, figures and units, and strength of evaluation. Table: location | current | problem | fix. List problems only.
+
+6. Final version
+Give the revised translation. Mark doubts [Uncertain] with alternatives. Don't put explanations in the text; list short suggested notes below for anything readers may not know.
+
+7. Export a glossary
+Export the names and terms as a tab-separated table in a code block: source | target | category | evidence | status (verified/uncertain).
+
+Optional
+--------
+Plain English: Translate into plain English: short sentences, one idea each, key information first, active voice, everyday words, terms explained on first use. [British/American] spelling.
+
+News adaptation: From the full translation, make a separate adapted version of about [length]: headline and lead, reorder by importance, cut and summarise as needed. Keep facts, attribution and the meaning of quotes. List what you changed.
+
+Translation theory: Translate following [e.g. Venuti's foreignization / Fu Lei's spiritual resemblance]. First say in three points what that means for this text. Add and remove no content, and don't pile on ornament for style.
+
+Glossary: The attached file is a glossary. Use verified entries as given; if one seems wrong in context, still use it and explain why.
+
+Contracts: One rendering per defined term; keep modal strength; don't merge conditions or change scope; keep and point out ambiguities.
